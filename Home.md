@@ -1,0 +1,4 @@
+Welcome to the adm0001 wiki!
+The pupils start by playing and analysing educational computer games, identifying those features that make a game successful. They then plan and design a game, with a clear target audience in mind. They create a working prototype, and then develop it further to add functionality and improve the user interface. They test their game and make any necessary changes. We are Developers form a key part of the IT team and may be required to modify existing software products or develop entirely new resources.
+
+Develop, test and implement new software programs. Clearly and regularly communicate with management and technical support colleagues. Design and update software database. This includes, but is not limited to: Software Applications, Web Sites, Data Communication Processes and User Interfaces. adm0001
